@@ -10,7 +10,7 @@
 <picture>
   <img align="left" width="8%" src="assets/spacer.svg" alt="">
 </picture>
-<a href="https://egorthinks.github.io/git-bonsai/?u=sirtheprogrammer">
+<a href="https://egorthinks.github.io/git-bonsai/?u=salterhoper">
   <img src="output/bonsai.gif" align="left" width="37%" alt="My GitHub bonsai swaying in the wind, petals falling — open the interactive playground">
 </a>
 <br clear="all">
